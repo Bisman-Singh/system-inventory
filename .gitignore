@@ -1,0 +1,7 @@
+*.log
+*.html
+*.json
+*.bak
+*.swp
+*.tmp
+.DS_Store
